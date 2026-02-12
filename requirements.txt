@@ -1,0 +1,7 @@
+streamlit==1.40.0
+streamlit-drawable-canvas==0.9.3
+openai>=1.40.0
+opencv-python-headless
+numpy
+matplotlib
+pillow
